@@ -5,4 +5,5 @@ The home meetup page is at [New York Azure Machine Learning Meetup](https://www.
 Presentations for the Data Science Virtual Machine sessions are here: [DSVM presentations](https://github.com/jimwill3/NY-AZML-Meetup/tree/DSVM)
 
 Material for the CNTK sessions are at [CNTK content](https://github.com/jimwill3/NY-AZML-Meetup/tree/CNTK)
+
 Session 2 (Jun29) on CNTK using Python published to CNTK branch.
